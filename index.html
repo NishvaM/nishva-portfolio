@@ -3,361 +3,273 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nishva's developer portfolio showcasing projects, skills and experience.">
-  <title>Nishva | Developer Portfolio</title>
+  <meta name="description" content="Nishva, a Computer Science graduate and full stack developer. Projects, skills and experience in web and mobile development.">
+  <meta name="theme-color" content="#985d57">
+  <meta property="og:title" content="Nishva | Full Stack Developer">
+  <meta property="og:description" content="Responsive websites, web apps and mobile apps. See my projects and get in touch.">
+  <meta property="og:type" content="website">
+  <title>Nishva | Full Stack Developer Portfolio</title>
   <link rel="stylesheet" href="assets/style/style.css">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
 <header class="site-header">
+  <a class="brand" href="#spotlight" aria-label="Nishva home">Nishva<span>.</span></a>
 
-    <a class="brand" href="#spotlight" aria-label="Nishva home">
-        Nishva<span>.</span>
-    </a>
+  <nav class="main-nav" id="navLinks" aria-label="Main navigation">
+    <a class="click active" href="#spotlight">Home</a>
+    <a class="click" href="#about-spotlight">About</a>
+    <a class="click" href="#projects">Projects</a>
+    <a class="click" href="#skills">Skills</a>
+    <a class="nav-cta" href="#contact">Let's Talk</a>
+  </nav>
 
-    <nav class="main-nav" id="navLinks" aria-label="Main navigation">
-        <a class="click active" href="#spotlight">Home</a>
-        <a class="click" href="#about-spotlight">About</a>
-        <a class="click" href="#projects">Projects</a>
-        <a class="click" href="#skills">Skills</a>
-        <a class="nav-cta" href="#contact">Let's Talk</a>
-    </nav>
-
-    <button class="menu-btn" id="menuBtn"
-        aria-label="Open navigation menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
 </header>
 
-  <main>
-    <section id="spotlight" class="hero section-wrap">
-      <div class="hero-copy">
-        <p class="eyebrow">Hello, welcome to my portfolio</p>
-        <h2>Hi, I'm <span class="hero-name">Nishva</span></h2>
-        <h1>Full Stack<br><span>Developer</span></h1>
-        <p class="hero-description">I build responsive websites and web applications with clean interfaces and reliable functionality.</p>
-        <ul class="hero-tags" aria-label="Technologies">
-          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li>
-        </ul>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">View Projects</a>
-          <a class="button button-outline" href="#contact">Contact Me</a>
-        </div>
-        <div class="hero-socials">
-          <a href="mailto:nishvayoosuf@gmail.com">Email me</a>
-          <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
+<main id="main">
+  <section id="spotlight" class="hero section-wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">Hello, welcome to my portfolio</p>
+      <p class="hero-greeting">Hi, I'm <span class="hero-name">Nishva</span></p>
+      <h1>Full Stack<br><span>Developer</span></h1>
+      <p class="hero-description">I build responsive websites and web applications with clean interfaces and reliable functionality.</p>
+      <p class="availability"><span class="dot" aria-hidden="true"></span>Open to internships and full-time roles</p>
+      <ul class="hero-tags" aria-label="Technologies">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#projects">View Projects</a>
+        <a class="button button-outline" href="#contact">Contact Me</a>
       </div>
-      <div class="hero-visual">
-        <div class="profile-picture">
-          <img class="profile-background" src="assets/images/background.jpg" alt="" aria-hidden="true">
-          <img class="profile-image" src="assets/images/profile.png" alt="Nishva">
-        </div>
+      <div class="hero-socials">
+        <a href="mailto:nishvayoosuf@gmail.com">Email me</a>
+        <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/nishva-m-0b3006395" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
       </div>
-    </section>
+    </div>
+    <div class="hero-visual">
+      <div class="profile-picture">
+        <img class="profile-background" src="assets/images/background.jpg" alt="" aria-hidden="true" width="450" height="450">
+        <img class="profile-image" src="assets/images/profile.png" alt="Portrait of Nishva" width="405" height="360">
+      </div>
+    </div>
+  </section>
 
-    <section id="about-spotlight" class="about-section">
-      <div class="section-wrap about-layout">
-        <div class="about-image-wrap">
-          <img src="assets/images/aboutme.png" alt="Illustration representing Nishva">
-        </div>
-        <div class="about-copy">
-          <p class="eyebrow">A little about me</p>
-          <h2>About Me</h2>
-          <p class="about-intro">I'm Nishva, a Computer Science graduate interested in web development and building useful digital experiences. I enjoy turning ideas into responsive interfaces and continuously improving my development skills.</p>
+  <section id="about-spotlight" class="about-section">
+    <div class="section-wrap about-layout">
+      <div class="about-image-wrap">
+        <img src="assets/images/aboutme.png" alt="Illustration representing Nishva" width="390" height="390" loading="lazy">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">A little about me</p>
+        <h2>About Me</h2>
+        <p class="about-intro">I'm Nishva, a Computer Science graduate interested in web development and building useful digital experiences. I enjoy turning ideas into responsive interfaces and continuously improving my development skills.</p>
 
-          <div class="profile-tabs">
-            <div class="tab-buttons" role="tablist" aria-label="About information">
-              <button class="tab-btn active" type="button" role="tab" id="tab-education" aria-controls="education" aria-selected="true" data-tab="education">Education</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" data-tab="experience">Experience</button>
-              <button class="tab-btn" type="button" role="tab" id="tab-contacts" aria-controls="contacts" aria-selected="false" data-tab="contacts">Contacts</button>
-            </div>
+        <div class="profile-tabs">
+          <div class="tab-buttons" role="tablist" aria-label="About information">
+            <button class="tab-btn active" type="button" role="tab" id="tab-education" aria-controls="education" aria-selected="true" data-tab="education">Education</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-experience" aria-controls="experience" aria-selected="false" tabindex="-1" data-tab="experience">Experience</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-contacts" aria-controls="contacts" aria-selected="false" tabindex="-1" data-tab="contacts">Contacts</button>
+          </div>
 
-            <div class="tab-content active" id="education" role="tabpanel" aria-labelledby="tab-education">
-              <article class="info-item">
-                <h3>MEA Engineering College</h3>
-                <h4>B.Tech — Computer Science and Engineering</h4>
-                <p>Graduated with a degree in Computer Science and Engineering under KTU University.</p>
-              </article>
-            </div>
+          <div class="tab-content active" id="education" role="tabpanel" aria-labelledby="tab-education">
+            <article class="info-item">
+              <h3>MEA Engineering College</h3>
+              <h4>B.Tech, Computer Science and Engineering</h4>
+              <p>Graduated in 2026 with a CGPA of 8.70/10 under APJ Abdul Kalam Technological University (KTU).</p>
+            </article>
+          </div>
 
-            <div class="tab-content" id="experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
-              <article class="info-item">
-                <h3>Kalkus Studio</h3>
-                <h4>Full Stack Developer - Intern (Present)</h4>
-                <p>Working on web development, building responsive websites, and gaining hands-on experience in frontend and backend technologies.</p>
-              </article>
-              <article class="info-item">
-                <h3>Torc Infotech</h3>
-                <h4>AI Intern</h4>
-                <p>Completed an internship and gained exposure to artificial intelligence concepts and practical applications.</p>
-              </article>
-              <!--<article class="info-item">
-                <h3>Technical Mentor Intern</h3>
-                <h4>Internship</h4>
-                <p>Supported learners with technical concepts, programming practice and project-related guidance.</p>
-              </article>-->
-            </div>
+          <div class="tab-content" id="experience" role="tabpanel" aria-labelledby="tab-experience" hidden>
+            <article class="info-item">
+              <h3>Kalkus Studio</h3>
+              <h4>Full Stack Developer Intern (Present)</h4>
+              <p>Building responsive websites and gaining hands-on experience across frontend and backend technologies.</p>
+            </article>
+            <article class="info-item">
+              <h3>Torc Infotech</h3>
+              <h4>AI Intern</h4>
+              <p>Completed an internship covering artificial intelligence concepts and their practical applications.</p>
+            </article>
+          </div>
 
-            <div class="tab-content" id="contacts" role="tabpanel" aria-labelledby="tab-contacts" hidden>
-              <article class="info-item">
-                <h3>Get in touch</h3>
-                <p>Email: <a href="mailto:nishvayoosuf@gmail.com">nishvayoosuf@gmail.com</a></p>
-                <p>GitHub: <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer">github.com/NishvaM</a></p>
-                <p>LinkedIn: <a href="https://www.linkedin.com/in/nishva-m-0b3006395?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">linkedin.com/in/nishva-m-0b3006395</a></p>
-              </article>
-            </div>
+          <div class="tab-content" id="contacts" role="tabpanel" aria-labelledby="tab-contacts" hidden>
+            <article class="info-item">
+              <h3>Get in touch</h3>
+              <p>Email: <a href="mailto:nishvayoosuf@gmail.com">nishvayoosuf@gmail.com</a></p>
+              <p>GitHub: <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer">github.com/NishvaM</a></p>
+              <p>LinkedIn: <a href="https://www.linkedin.com/in/nishva-m-0b3006395" target="_blank" rel="noopener noreferrer">linkedin.com/in/nishva-m-0b3006395</a></p>
+            </article>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-<section id="projects" class="section-wrap projects-section">
+  <section id="projects" class="section-wrap projects-section">
+    <div class="section-heading">
+      <p class="eyebrow">What I've been working on</p>
+      <h2>My Projects</h2>
+      <p>A collection of applications, platforms and solutions I've worked on.</p>
+    </div>
 
-  <div class="section-heading">
-    <p class="eyebrow">What I've been working on</p>
-    <h2>My Projects</h2>
-    <p>A collection of applications, platforms and solutions I've worked on.</p>
-  </div>
+    <div class="project-grid">
 
-  <div class="project-grid">
-
-    <!-- CYBER SHIELD -->
-    <article class="project-card">
-      <img src="assets/images/portfolio-cybersecurity.png"
-           alt="Cyber Shield project preview"
-           class="project-image">
-
-      <div class="project-details">
-        <h3>Cyber Shield</h3>
-
-        <p>
-          An AI-powered browser extension for real-time phishing
-          detection and gamified cybersecurity awareness using
-          machine learning and URL analysis.
-        </p>
-
-        <p class="tech-stack">
-          HTML · CSS · JavaScript · Python · Flask · CatBoost
-        </p>
-
-        <div class="project-links">
-          <a href="YOUR_CYBERSHIELD_GITHUB_LINK"
-             target="_blank" rel="noopener noreferrer"
-             class="github-btn">
-            <i class="fa-brands fa-github"></i> GitHub
-          </a>
+      <article class="project-card">
+        <img src="assets/images/portfolio-cybersecurity.png" alt="Cyber Shield project preview" class="project-image" width="600" height="420" loading="lazy">
+        <div class="project-details">
+          <h3>Cyber Shield</h3>
+          <p>An AI-powered browser extension for real-time phishing detection and gamified cybersecurity awareness using machine learning and URL analysis.</p>
+          <p class="tech-stack">HTML · CSS · JavaScript · Python · Flask · CatBoost</p>
+          <div class="project-links">
+            <!-- TODO: paste your Cyber Shield repo link in href, then delete this comment and the "hidden" attribute -->
+            <a href="#" hidden target="_blank" rel="noopener noreferrer" class="github-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-    <!-- GLOBAL STARTUP EXCHANGE -->
-    <article class="project-card">
-      <img src="assets/images/portfolio-global.png"
-           alt="Global Startup Exchange project preview"
-           class="project-image">
-
-      <div class="project-details">
-        <h3>Global Startup Exchange Network</h3>
-
-        <p>
-          A full-stack networking platform connecting startups,
-          investors, mentors and local partners with real-time
-          messaging, funding requests and resource sharing.
-        </p>
-
-        <p class="tech-stack">
-          JavaScript · Node.js · Express.js · Supabase · Socket.IO
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/NishvaM/Global-Startup-Exchange-Network"
-             target="_blank" rel="noopener noreferrer"
-             class="github-btn">
-            <i class="fa-brands fa-github"></i> GitHub
-          </a>
-
-          <a href="https://gsen-in.vercel.app"
-             target="_blank" rel="noopener noreferrer"
-             class="demo-btn">
-            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
-          </a>
+      <article class="project-card">
+        <img src="assets/images/portfolio-global.png" alt="Global Startup Exchange Network project preview" class="project-image" width="600" height="420" loading="lazy">
+        <div class="project-details">
+          <h3>Global Startup Exchange Network</h3>
+          <p>A full-stack networking platform connecting startups, investors, mentors and local partners with real-time messaging, funding requests and resource sharing.</p>
+          <p class="tech-stack">JavaScript · Node.js · Express.js · Supabase · Socket.IO</p>
+          <div class="project-links">
+            <a href="https://github.com/NishvaM/Global-Startup-Exchange-Network" target="_blank" rel="noopener noreferrer" class="github-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+            <a href="https://gsen-in.vercel.app" target="_blank" rel="noopener noreferrer" class="demo-btn">
+              Live Demo <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+            </a>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-    <!-- HOSPITAL MANAGEMENT -->
-    <article class="project-card">
-      <img src="assets/images/hospital.png"
-           alt="Hospital Management System preview"
-           class="project-image">
-
-      <div class="project-details">
-        <h3>Hospital Management System</h3>
-
-        <p>
-          A hospital management system designed to organize
-          hospital information and simplify day-to-day
-          administrative operations.
-        </p>
-
-        <p class="tech-stack">
-          HTML · CSS · JavaScript · Database
-        </p>
-
-        <div class="project-links">
-          <a href=""
-             target="_blank" rel="noopener noreferrer"
-             class="github-btn">
-            <i class="fa-brands fa-github"></i> GitHub
-          </a>
+      <article class="project-card">
+        <img src="assets/images/hospital.png" alt="Hospital Management System preview" class="project-image" width="600" height="420" loading="lazy">
+        <div class="project-details">
+          <h3>Hospital Management System</h3>
+          <p>A hospital management system designed to organize hospital information and simplify day-to-day administrative operations.</p>
+          <p class="tech-stack">HTML · CSS · PHP · MySQL</p>
+          <div class="project-links">
+            <!-- TODO: paste your Hospital Management repo link in href, then delete this comment and the "hidden" attribute -->
+            <a href="#" hidden target="_blank" rel="noopener noreferrer" class="github-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-    <!-- CALIFNCO WATER APP -->
-    <article class="project-card">
-      <img src="assets/images/califnco.png"
-           alt="Califnco Water App preview"
-           class="project-image">
-
-      <div class="project-details">
-        <h3>Califnco Water App</h3>
-
-        <p>
-          A mobile e-commerce application for water purification
-          products featuring customer and dealer dashboards,
-          order management, location selection, payment
-          integration and an admin panel.
-        </p>
-
-        <p class="tech-stack">
-          React Native · Expo · Firebase · Razorpay · EmailJS
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/NishvaM/CalifncoWaterApp"
-             target="_blank" rel="noopener noreferrer"
-             class="github-btn">
-            <i class="fa-brands fa-github"></i> GitHub
-          </a>
+      <article class="project-card">
+        <img src="assets/images/califnco.png" alt="Califnco Water App preview" class="project-image" width="600" height="420" loading="lazy">
+        <div class="project-details">
+          <h3>Califnco Water App</h3>
+          <p>A mobile e-commerce app for water purification products with customer and dealer dashboards, order management, location selection, payments and an admin panel.</p>
+          <p class="tech-stack">React Native · Expo · Firebase · Razorpay · EmailJS</p>
+          <div class="project-links">
+            <a href="https://github.com/NishvaM/CalifncoWaterApp" target="_blank" rel="noopener noreferrer" class="github-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-    <!-- PERSONAL PORTFOLIO -->
-    <article class="project-card">
-      <img src="assets/images/portfolio.png"
-           alt="Personal Portfolio Website preview"
-           class="project-image">
-
-      <div class="project-details">
-        <h3>Personal Portfolio Website</h3>
-
-        <p>
-          A responsive personal portfolio showcasing my technical
-          skills, professional experience and development projects
-          through a clean and modern user interface.
-        </p>
-
-        <p class="tech-stack">
-          HTML · CSS · JavaScript · Vercel
-        </p>
-
-        <div class="project-links">
-          <a href="https://github.com/NishvaM/nishva-portfolio"
-             target="_blank" rel="noopener noreferrer"
-             class="github-btn">
-            <i class="fa-brands fa-github"></i> GitHub
-          </a>
+      <article class="project-card">
+        <img src="assets/images/portfolio.png" alt="Personal portfolio website preview" class="project-image" width="600" height="420" loading="lazy">
+        <div class="project-details">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive portfolio showcasing my skills, experience and projects through a clean, modern interface.</p>
+          <p class="tech-stack">HTML · CSS · JavaScript · Vercel</p>
+          <div class="project-links">
+            <a href="https://github.com/NishvaM/nishva-portfolio" target="_blank" rel="noopener noreferrer" class="github-btn">
+              <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
+            </a>
+          </div>
         </div>
-      </div>
-    </article>
+      </article>
 
-  </div>
+    </div>
 
-  <div class="all-projects">
-    <a href="https://github.com/NishvaM"
-       target="_blank" rel="noopener noreferrer"
-       class="all-projects-btn">
-      <i class="fa-brands fa-github"></i>
-      View All Projects on GitHub
-      <i class="fa-solid fa-arrow-right"></i>
-    </a>
-  </div>
+    <div class="all-projects">
+      <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer" class="all-projects-btn">
+        <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+        View all projects on GitHub
+        <svg class="icon" aria-hidden="true"><use href="#i-out"/></svg>
+      </a>
+    </div>
+  </section>
 
-</section>
+  <section id="skills" class="skills-section section-wrap">
+    <div class="section-heading">
+      <p class="eyebrow">Tools I work with</p>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-container">
+      <article class="skills-spotlight"><h3>Frontend</h3>
+        <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div></article>
+      <article class="skills-spotlight"><h3>Backend</h3>
+        <div class="skill-list"><span>Node.js</span><span>Express.js</span><span>REST APIs</span></div></article>
+      <article class="skills-spotlight"><h3>Languages</h3>
+        <div class="skill-list"><span>JavaScript</span><span>Python</span><span>Java</span><span>C</span></div></article>
+      <article class="skills-spotlight"><h3>Databases</h3>
+        <div class="skill-list"><span>MySQL</span><span>Supabase</span><span>Firebase</span></div></article>
+      <article class="skills-spotlight"><h3>Mobile</h3>
+        <div class="skill-list"><span>React Native</span><span>Expo</span></div></article>
+      <article class="skills-spotlight"><h3>Tools</h3>
+        <div class="skill-list"><span>Git &amp; GitHub</span><span>VS Code</span><span>WAMP</span><span>Vercel</span></div></article>
+    </div>
+  </section>
 
-
-    <section id="skills" class="skills-section section-wrap">
+  <section id="contact" class="contact-section">
+    <div class="section-wrap">
       <div class="section-heading">
-        <p class="eyebrow">Tools I work with</p>
-        <h2>Skills</h2>
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let's Connect</h2>
+        <p>Feel free to contact me about opportunities or collaborations.</p>
       </div>
-      <div class="skills-container">
-        <article class="skills-spotlight">
-          <h3>Frontend</h3>
-          <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-        </article>
-        <article class="skills-spotlight">
-          <h3>Backend</h3>
-          <div class="skill-list"><span>Node.js</span><span>Express.js</span><span>Python</span></div>
-        </article>
-        <article class="skills-spotlight">
-          <h3>Database</h3>
-          <div class="skill-list"><span>MySQL</span><span>SQL</span><span>phpMyAdmin</span></div>
-        </article>
-        <article class="skills-spotlight">
-          <h3>Programming</h3>
-          <div class="skill-list"><span>JavaScript</span><span>Python</span><span>C</span></div>
-        </article>
-        <article class="skills-spotlight">
-          <h3>Tools</h3>
-          <div class="skill-list"><span>VS Code</span><span>Git</span><span>WAMP</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-      <div class="section-wrap">
-        <div class="section-heading">
-          <p class="eyebrow">Have a project in mind?</p>
-          <h2>Let's Connect</h2>
-          <p>Feel free to contact me for opportunities or collaborations.</p>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h3>Get in touch</h3>
+          <a href="tel:+919207471732">+91 92074 71732</a>
+          <a href="mailto:nishvayoosuf@gmail.com">nishvayoosuf@gmail.com</a>
+          <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/nishva-m-0b3006395" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
-        <div class="contact-layout">
-          <div class="contact-info">
-            <h3>Get in touch</h3>
-            <a href="tel:9207471732">+91 92074 71732</a>
-            <a href="mailto:nishvayoosuf@gmail.com">nishvayoosuf@gmail.com</a>
-            <a href="https://github.com/NishvaM" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/nishva-m-0b3006395?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer">Linkedin</a>
-          </div>
-          <form id="contact-form" action="https://formsubmit.co/nishvayoosuf@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New message from Nishva's portfolio">
-            <input type="hidden" name="_captcha" value="true">
-            <label for="form-name">Name</label>
-            <input type="text" name="name" id="form-name" placeholder="Enter your name" required>
-            <label for="form-email">Email</label>
-            <input type="email" name="email" id="form-email" placeholder="Enter your email" required>
-            <label for="form-message">Message</label>
-            <textarea id="form-message" name="message" placeholder="Write your message" rows="5" required></textarea>
-            <button type="submit" class="button button-primary">Send Message</button>
-            <p class="form-note" id="form-note" aria-live="polite">Your email app isn't needed. This form is submitted through FormSubmit.</p>
-          </form>
-        </div>
+        <form id="contact-form" action="https://formsubmit.co/nishvayoosuf@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="New message from Nishva's portfolio">
+          <input type="hidden" name="_captcha" value="true">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <label for="form-name">Name</label>
+          <input type="text" name="name" id="form-name" placeholder="Enter your name" autocomplete="name" required>
+          <label for="form-email">Email</label>
+          <input type="email" name="email" id="form-email" placeholder="Enter your email" autocomplete="email" required>
+          <label for="form-message">Message</label>
+          <textarea id="form-message" name="message" placeholder="Write your message" rows="5" required></textarea>
+          <button type="submit" class="button button-primary">Send Message</button>
+          <p class="form-note" id="form-note" aria-live="polite">Messages go straight to my inbox. No email app needed.</p>
+        </form>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+</main>
 
-  <footer class="site-footer">
-    <p>© <span id="year"></span> Nishva. All rights reserved.</p>
-    <a href="#spotlight">Back to top ↑</a>
-  </footer>
+<footer class="site-footer">
+  <p>© <span id="year">2026</span> Nishva. All rights reserved.</p>
+  <a href="#spotlight">Back to top ↑</a>
+</footer>
 
-  <script src="assets/pages/index.js"></script>
+<script src="assets/pages/index.js"></script>
 </body>
 </html>
